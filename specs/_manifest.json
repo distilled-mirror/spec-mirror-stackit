@@ -93,7 +93,7 @@
     "path": "services/git/v1beta/git.json",
     "output": "git.json",
     "openapi": "3.0.3",
-    "paths": 12
+    "paths": 14
   },
   {
     "service": "iaas",
