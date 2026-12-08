@@ -37,7 +37,7 @@
     "path": "services/cdn/v1/cdn.json",
     "output": "cdn.json",
     "openapi": "3.0.4",
-    "paths": 10
+    "paths": 12
   },
   {
     "service": "certificates",
@@ -165,7 +165,7 @@
     "path": "services/mailout/v1beta1/mailout.json",
     "output": "mailout.json",
     "openapi": "3.0.3",
-    "paths": 10
+    "paths": 8
   },
   {
     "service": "mariadb",
