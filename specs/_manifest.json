@@ -376,6 +376,14 @@
     "paths": 11
   },
   {
+    "service": "support-booking",
+    "version": "v1alpha2",
+    "path": "services/support-booking/v1alpha2/support-booking.json",
+    "output": "support_booking.json",
+    "openapi": "3.0.0",
+    "paths": 3
+  },
+  {
     "service": "telemetry-link",
     "version": "v1",
     "path": "services/telemetry-link/v1/telemetry-link.json",
