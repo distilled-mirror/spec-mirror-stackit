@@ -205,7 +205,7 @@
     "path": "services/object-storage/v2/object-storage.json",
     "output": "object_storage.json",
     "openapi": "3.0.2",
-    "paths": 11
+    "paths": 12
   },
   {
     "service": "observability",
